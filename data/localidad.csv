@@ -1,0 +1,21 @@
+﻿ID_Localidad;ID_Habitat;Nombre_Localidad;Comuna;Region;Latitud;Longitud
+1;1;Parque Metropolitano de Santiago;Providencia;Metropolitana;-33,42;-70,61
+2;2;Parque Nacional La Campana;Olmué;Valparaíso;-32,95;-71,13
+3;3;Santuario Roca Oceánica;Concón;Valparaíso;-32,92;-71,53
+4;4;Parque Nacional Huerquehue;Pucón;La Araucanía;-39,15;-71,72
+5;5;Parque Nacional Lauca;Putre;Arica y Parinacota;-18,24;-69,35
+6;6;Parque Nacional Torres del Paine;Torres del Paine;Magallanes;-51,08;-72,95
+7;7;Valle de la Luna;San Pedro de Atacama;Antofagasta;-22,91;-68,32
+8;4;Parque Nacional Chiloé;Castro;Los Lagos;-42,5;-74,11
+9;3;Monumento Natural La Portada;Antofagasta;Antofagasta;-23,54;-70,43
+10;4;Parque Nacional Vicente Pérez Rosales;Puerto Varas;Los Lagos;-41,11;-72,48
+11;8;Humedal El Yali;Santo Domingo;Valparaíso;-33,65;-71,68
+12;5;Salar de Surire;Putre;Arica y Parinacota;-18,83;-69,09
+13;4;Parque Nacional Conguillío;Melipeuco;La Araucanía;-38,64;-71,74
+14;2;Reserva Nacional Radal Siete Tazas;Molina;Maule;-35,46;-70,99
+15;2;Cajón del Maipo;San José de Maipo;Metropolitana;-33,64;-70,35
+16;4;Parque Tantauco;Quellón;Los Lagos;-43,14;-74,01
+17;2;Valle del Elqui;Vicuña;Coquimbo;-29,97;-70,55
+18;7;Parque Nacional Pan de Azúcar;Chañaral;Atacama;-26,15;-70,66
+19;1;Quinta Vergara;Viña del Mar;Valparaíso;-33,02;-71,55
+20;8;Santuario de la Naturaleza Carlos Anwandter;Valdivia;Los Ríos;-39,79;-73,23

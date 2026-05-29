@@ -1,0 +1,18 @@
+﻿ID_Especie;Nombre_Cientifico;Nombre_Comun;Categoria_Rareza
+1;Zonotrichia capensis;Chincol;Común
+2;Vanellus chilensis;Queltehue;Común
+3;Turdus falcklandii;Zorzal;Común
+4;Sephanoides sephaniodes;Picaflor Chico;Común
+5;Sturnella loyca;Loica;Común
+6;Glaucidium nanum;Chuncho;Poco Común
+7;Larus dominicanus;Gaviota Dominicana;Común
+8;Mimus thenca;Tenca;Común
+9;Phytotoma rara;Rara;Poco Común
+10;Athene cunicularia;Pequén;Poco Común
+11;Milvago chimango;Tiuque;Común
+12;Falco sparverius;Cernícalo;Común
+13;Scelorchilus rubecula;Chucao;Poco Común
+14;Theristicus melanopis;Bandurria;Común
+15;Anairetes parulus;Cachudito;Común
+16;Ochetorhynchus melanurus;Chiricoca;Raro
+17;Dryobates lignarius;Carpinterito;Poco Común

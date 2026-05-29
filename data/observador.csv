@@ -1,0 +1,151 @@
+﻿ID_Observador;Nombre;Apellido_Paterno;Apellido_Materno;Region_Residencia;Comuna_Residencia
+1;Fulgencio;Tovar;Villanueva;Biobío;Concepción
+2;Cristóbal;Robles;Garcia;La Araucanía;Temuco
+3;Dionisia;Correa;Jaén;Valparaíso;Viña del Mar
+4;Zoraida;Cánovas;Pagès;Antofagasta;Antofagasta
+5;Luisina;Seguí;Morán;La Araucanía;Temuco
+6;Miguel;Maza;Ribes;Valparaíso;Viña del Mar
+7;Jovita;Perea;Rocamora;Valparaíso;Valparaíso
+8;Roldán;Coronado;Aguilera;Biobío;Concepción
+9;Román;Campos;Guerrero;Valparaíso;Viña del Mar
+10;Elba;Calderón;Zamorano;Los Lagos;Puerto Montt
+11;Concha;Borrás;Conesa;Metropolitana;Buin
+12;Anna;Guzman;Sainz;Metropolitana;Santiago
+13;Cecilio;Girón;Gonzalo;Metropolitana;Buin
+14;Claudia;Olivares;Perales;Biobío;Concepción
+15;Paloma;Vidal;Caparrós;Metropolitana;Santiago
+16;Eugenia;Escudero;Rey;Biobío;Concepción
+17;Xiomara;Machado;Perera;Los Lagos;Puerto Montt
+18;Gloria;Arcos;Coello;La Araucanía;Temuco
+19;Flor;Mate;Pina;Los Lagos;Puerto Montt
+20;Regina;Bárcena;Bello;Valparaíso;Valparaíso
+21;Saturnino;Puente;Viana;Antofagasta;Antofagasta
+22;Primitivo;Aguilar;Arrieta;Biobío;Concepción
+23;Elisa;Porta;Arcos;Metropolitana;Santiago
+24;Amador;Mendez;Aguiló;Valparaíso;Valparaíso
+25;Magdalena;Cañizares;Goicoechea;La Araucanía;Temuco
+26;María Del Carmen;Ledesma;Peña;Los Lagos;Puerto Montt
+27;Glauco;Olivares;Bejarano;Valparaíso;Viña del Mar
+28;Esperanza;Ros;Gual;Valparaíso;Valparaíso
+29;Carmelita;Hernando;Vicens;Metropolitana;Santiago
+30;Elodia;Rojas;Mateu;Metropolitana;Buin
+31;Manola;Aragonés;Mendoza;Valparaíso;Viña del Mar
+32;Azeneth;Valls;Checa;Antofagasta;Antofagasta
+33;Febe;Uribe;Ríos;Metropolitana;Buin
+34;Luis Ángel;Cerdá;Velasco;Metropolitana;Santiago
+35;Lina;Vallés;Villalonga;Los Lagos;Puerto Montt
+36;Odalys;Ortiz;Catalá;La Araucanía;Temuco
+37;Vanesa;Roma;Pallarès;Metropolitana;Santiago
+38;Marc;Alcalde;Lozano;Valparaíso;Valparaíso
+39;Lupita;Ferrando;Isern;Los Lagos;Puerto Montt
+40;Jose Luis;Galan;Tejera;Los Lagos;Puerto Montt
+41;Camila;Plaza;Bermejo;La Araucanía;Temuco
+42;Clemente;Muro;Porta;Biobío;Concepción
+43;Maricruz;Romeu;Ángel;Metropolitana;Santiago
+44;Jenaro;Alvarado;Orozco;Metropolitana;Santiago
+45;Marisela;González;Arce;Los Lagos;Puerto Montt
+46;Anastasia;Sevilla;Campos;La Araucanía;Temuco
+47;Macaria;Perales;Melero;Metropolitana;Santiago
+48;Melchor;Amo;Jiménez;Los Lagos;Puerto Montt
+49;Nélida;Delgado;Gallardo;Valparaíso;Viña del Mar
+50;Reyna;Rincón;Mena;Metropolitana;Santiago
+51;Emilio;Santamaria;Aguilar;Valparaíso;Valparaíso
+52;Iris;Trillo;Garriga;Antofagasta;Antofagasta
+53;Estefanía;Bayón;Reyes;La Araucanía;Temuco
+54;Ismael;Sevilla;Tormo;Metropolitana;Santiago
+55;Sara;Gallego;Manzanares;Antofagasta;Antofagasta
+56;Encarnita;Carnero;Ríos;La Araucanía;Temuco
+57;Selena;Cases;Lladó;Metropolitana;Buin
+58;Celso;Luján;Cervantes;La Araucanía;Temuco
+59;Ceferino;Enríquez;Vilar;Valparaíso;Valparaíso
+60;Fabián;Gascón;Francisco;Metropolitana;Santiago
+61;Bernardo;Alcalá;Ropero;Metropolitana;Santiago
+62;Haroldo;Tamarit;Peiró;Valparaíso;Valparaíso
+63;Pánfilo;Blanch;Plana;Los Lagos;Puerto Montt
+64;Severiano;Sevillano;Ayuso;Metropolitana;Santiago
+65;Marcela;Palomino;Pulido;Valparaíso;Viña del Mar
+66;Claudio;Prats;Morata;Antofagasta;Antofagasta
+67;Amada;Piña;Cornejo;La Araucanía;Temuco
+68;Ana Sofía;Bustos;Luna;Antofagasta;Antofagasta
+69;Guadalupe;Alberto;Santana;Valparaíso;Valparaíso
+70;Cristian;Maldonado;Olmo;Antofagasta;Antofagasta
+71;Ámbar;Sanabria;Fábregas;Metropolitana;Santiago
+72;Jeremías;Manzanares;Cortés;Metropolitana;Santiago
+73;Amalia;Ayuso;Cifuentes;Metropolitana;Buin
+74;Heriberto;Barragán;Perea;Valparaíso;Viña del Mar
+75;Guiomar;Pastor;Talavera;Antofagasta;Antofagasta
+76;Agustina;Gisbert;Dávila;La Araucanía;Temuco
+77;Isidoro;Belda;Barrena;Valparaíso;Valparaíso
+78;Jose Ignacio;Amador;Martorell;Biobío;Concepción
+79;Jorge;Verdugo;Nevado;Valparaíso;Viña del Mar
+80;Glauco;Parra;Montalbán;Metropolitana;Buin
+81;Fátima;Lladó;Hernandez;Los Lagos;Puerto Montt
+82;Benita;Llanos;Bertrán;Valparaíso;Valparaíso
+83;Fidela;Lladó;Vara;Los Lagos;Puerto Montt
+84;Hilda;Guerra;Carreras;Antofagasta;Antofagasta
+85;Timoteo;Mata;Milla;Metropolitana;Santiago
+86;Roberta;Iñiguez;Lloret;Metropolitana;Santiago
+87;Aitor;Toledo;Tejero;Biobío;Concepción
+88;Berta;Valentín;Acevedo;Metropolitana;Santiago
+89;Julie;Ortiz;Suárez;La Araucanía;Temuco
+90;Francisco;Iborra;Blanco;Valparaíso;Viña del Mar
+91;María;Narváez;Zurita;La Araucanía;Temuco
+92;Vera;Luz;Ribera;Antofagasta;Antofagasta
+93;Roberta;Enríquez;Iniesta;Antofagasta;Antofagasta
+94;Itziar;Sierra;Río;Biobío;Concepción
+95;Micaela;Maza;Neira;Biobío;Concepción
+96;Julieta;Verdugo;Roura;Valparaíso;Viña del Mar
+97;Albano;Torres;Cámara;Valparaíso;Viña del Mar
+98;Luis Ángel;Ferrán;Corominas;Metropolitana;Santiago
+99;Iris;Ariza;Mora;Valparaíso;Viña del Mar
+100;Loida;Briones;Gracia;Metropolitana;Santiago
+101;Hernando;Díez;Ávila;Valparaíso;Valparaíso
+102;Juanito;Cases;Salgado;Antofagasta;Antofagasta
+103;Arcelia;Gomila;Cal;Metropolitana;Buin
+104;Odalys;Contreras;Ordóñez;Valparaíso;Viña del Mar
+105;Amarilis;Ferreras;Pedrosa;La Araucanía;Temuco
+106;Eulalia;Cervantes;Lobo;Valparaíso;Valparaíso
+107;Fito;Rocamora;Bejarano;Metropolitana;Buin
+108;Ámbar;Lucena;Corral;La Araucanía;Temuco
+109;Héctor;Ramos;Suarez;Valparaíso;Valparaíso
+110;Cosme;Niño;Sanmiguel;Metropolitana;Santiago
+111;Petrona;Tomé;Diez;Metropolitana;Buin
+112;Macaria;Alcalde;Arellano;Metropolitana;Buin
+113;Maribel;Mir;Tolosa;Los Lagos;Puerto Montt
+114;Evelia;Jódar;Zabaleta;Antofagasta;Antofagasta
+115;Guiomar;Barriga;Barriga;La Araucanía;Temuco
+116;Yolanda;Villalobos;Garmendia;Los Lagos;Puerto Montt
+117;Timoteo;Botella;Roma;Metropolitana;Buin
+118;Dafne;Cáceres;Prats;Valparaíso;Viña del Mar
+119;Bienvenida;Moll;Almazán;La Araucanía;Temuco
+120;Juanita;Hernández;Ayllón;Biobío;Concepción
+121;Salud;Azcona;Mateo;Biobío;Concepción
+122;Piedad;Roca;Maza;Metropolitana;Buin
+123;Marta;Iborra;Gras;Antofagasta;Antofagasta
+124;Eligia;Rivas;Girona;Antofagasta;Antofagasta
+125;Manu;Llopis;Bastida;Metropolitana;Santiago
+126;Rosaura;Aramburu;Batalla;Metropolitana;Santiago
+127;Isabel;Cañas;Ortuño;Los Lagos;Puerto Montt
+128;Primitivo;Tirado;Arévalo;Valparaíso;Viña del Mar
+129;Nicodemo;Carbonell;Pina;Metropolitana;Santiago
+130;Rufina;Carrasco;Sanmartín;Metropolitana;Buin
+131;Gerónimo;Huertas;Duarte;Biobío;Concepción
+132;Jose Ramón;Prieto;Coll;Metropolitana;Buin
+133;Carmina;Zamorano;Catalán;Los Lagos;Puerto Montt
+134;Pepita;Vizcaíno;Cardona;Metropolitana;Buin
+135;Jordán;Rodríguez;Aznar;Valparaíso;Valparaíso
+136;Marcela;Olivera;Terrón;Biobío;Concepción
+137;Alexandra;Tenorio;Huertas;Metropolitana;Buin
+138;Clotilde;Antúnez;Galindo;Valparaíso;Valparaíso
+139;Tadeo;Linares;Figueras;Metropolitana;Buin
+140;Bibiana;Moraleda;Recio;Valparaíso;Viña del Mar
+141;Jesusa;Agustín;Albero;Antofagasta;Antofagasta
+142;Alma;Ocaña;Céspedes;Metropolitana;Buin
+143;Octavio;Pomares;Guillén;Los Lagos;Puerto Montt
+144;Rolando;Azcona;Ugarte;Valparaíso;Viña del Mar
+145;Salvador;Campo;Martinez;Antofagasta;Antofagasta
+146;Úrsula;Prado;Guerrero;Metropolitana;Buin
+147;Cristóbal;Aguado;Borrás;Los Lagos;Puerto Montt
+148;Casemiro;Ugarte;Menéndez;Metropolitana;Buin
+149;Aitor;Acero;Caro;Los Lagos;Puerto Montt
+150;Bárbara;Salamanca;Varela;Valparaíso;Valparaíso
